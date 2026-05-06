@@ -1,0 +1,24 @@
+{
+  "name": "vedicstoryweekly",
+  "version": "1.0.0",
+  "description": "Kid-friendly weekly Sanatan story site",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "import:stories": "node scripts/import-weekly-stories.cjs",
+    "backfill:illustrations": "node scripts/backfill-illustrations.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "next": "^16.2.3",
+    "postgres": "^3.4.9",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
